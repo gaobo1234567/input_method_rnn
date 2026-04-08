@@ -27,7 +27,7 @@ class InputMethodModel(nn.Module):
         result = self.linear(feature)
 
         return result
-
+#(64,5)->embedding(64,5,词向量维度128)->RNN(64,5,隐藏层256)->只要最后一个输出(64,1,256)->Linear(64,词表大小9351)
 if __name__ == '__main__':
     vocab_size = 1000
     # 定义测试数据

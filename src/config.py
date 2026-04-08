@@ -8,6 +8,8 @@ RAW_DATA_DIR = ROOT_DIR / 'data' / 'raw'
 PROCESSED_DATA_DIR = ROOT_DIR / 'data' / 'processed'
 # 模型目录
 MODEL_DIR = ROOT_DIR / 'models'
+# 日志目录
+LOG_DIR = ROOT_DIR / 'logs'
 
 # 2. 文件
 RAW_DATA_FILE = 'synthesized_.jsonl'
